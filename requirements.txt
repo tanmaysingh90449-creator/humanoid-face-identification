@@ -1,0 +1,6 @@
+opencv-contrib-python
+numpy
+# Optional: spoken greetings (offline text-to-speech)
+pyttsx3
+# Optional: serial link to Arduino for head servos
+pyserial
